@@ -99,7 +99,7 @@ CREATE TABLE contato (
 As configurações de conexão com o banco de dados são armazenadas em um arquivo separado `config/db.properties`, permitindo definir o endereço do servidor, o usuário e a senha utilizados pela aplicação.
 
 ```properties
-db.url=JDBC:mysql://localhost:3306/agenda
+db.url=jdbc:mysql://localhost:3306/agenda
 db.user=root
 db.password=SUA_SENHA
 ```
