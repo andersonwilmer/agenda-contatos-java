@@ -1,4 +1,7 @@
-![GitHub License](https://img.shields.io/github/license/andersonwilmer/agenda-contatos?style=for-the-badge)
+![GitHub License](https://img.shields.io/github/license/andersonwilmer/agenda-contatos?style=for-the-badge) -
+![Java](https://img.shields.io/badge/Java-Agenda-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) -
+![MySQL](https://img.shields.io/badge/MySQL-Banco_de_Dados-4479A1?style=for-the-badge&logo=mysql&logoColor=white) -
+![Maven](https://img.shields.io/badge/Maven-Depend%C3%AAncias-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
 # Agenda de Contatos
 
